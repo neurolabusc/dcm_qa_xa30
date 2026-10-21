@@ -5,6 +5,7 @@
 	"Manufacturer": "Siemens",
 	"ManufacturersModelName": "MAGNETOM Prisma Fit",
 	"InstitutionName": "Indiana University Psychology Department",
+	"InstitutionalDepartmentName": "None",
 	"InstitutionAddress": "East 10th Street 1101,Bloomington,IN,US,47405",
 	"DeviceSerialNumber": "67093",
 	"StationName": "MRC35062",
@@ -18,7 +19,8 @@
 	"ProtocolName": "gre_field_mapping",
 	"ScanningSequence": "GR",
 	"SequenceVariant": "SP",
-	"PulseSequenceName": "*fm2d2r",
+	"PulseSequenceType": "Spoiled Gradient Echo",
+	"SequenceName": "*fm2d2r",
 	"ImageType": ["ORIGINAL", "PRIMARY", "P", "NONE", "PHASE"],
 	"ImageTypeText": ["ORIGINAL", "PRIMARY", "P", "DIS2D"],
 	"NonlinearGradientCorrection": true,
@@ -35,10 +37,10 @@
 	"EchoTime": 0.01246,
 	"RepetitionTime": 0.6,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 90,
 	"EchoTime1": 0.01,
 	"EchoTime2": 0.01246,
-	"PartialFourier": 1,
 	"BaseResolution": 64,
 	"ShimSetting": [
 		2033,
@@ -64,6 +66,9 @@
 	"FrequencyEncodingSteps": 64,
 	"AcquisitionMatrixPE": 64,
 	"ReconMatrixPE": 64,
+	"ParallelReductionFactorInPlane": 1,
+	"ParallelReductionFactorOutOfPlane": 1,
+	"AcquisitionDuration": 76.182,
 	"PixelBandwidth": 260,
 	"DwellTime": 3e-05,
 	"PhaseEncodingDirection": "j-",
@@ -111,5 +116,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["fmap","_acq-fm2_phasediff"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20261011"
 }

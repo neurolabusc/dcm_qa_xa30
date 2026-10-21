@@ -5,6 +5,7 @@
 	"Manufacturer": "Siemens",
 	"ManufacturersModelName": "MAGNETOM Prisma Fit",
 	"InstitutionName": "Indiana University Psychology Department",
+	"InstitutionalDepartmentName": "None",
 	"InstitutionAddress": "East 10th Street 1101,Bloomington,IN,US,47405",
 	"DeviceSerialNumber": "67093",
 	"StationName": "MRC35062",
@@ -18,8 +19,9 @@
 	"ProtocolName": "asl_2d_tra",
 	"ScanningSequence": "EP",
 	"SequenceVariant": "SK",
+	"PulseSequenceType": "Gradient Echo EPI",
 	"ScanOptions": "PFP\\SAT1\\FS",
-	"PulseSequenceName": "*epfid2d1_64",
+	"SequenceName": "*epfid2d1_64",
 	"ImageType": ["DERIVED", "PRIMARY", "ASL", "SUBTRACTION", "MAGNITUDE"],
 	"ImageTypeText": ["DERIVED", "PRIMARY", "ASL", "NORM", "DIS2D", "SUB", "TTEST"],
 	"NonlinearGradientCorrection": true,
@@ -38,6 +40,7 @@
 	"EchoTime": 0.011,
 	"RepetitionTime": 4.8,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 90,
 	"LabelingDuration": 1.8,
 	"PostLabelingDelay": 1.8,
@@ -72,6 +75,8 @@
 	"AcquisitionMatrixPE": 64,
 	"ReconMatrixPE": 64,
 	"BandwidthPerPixelPhaseEncode": 39.063,
+	"ParallelReductionFactorInPlane": 1,
+	"ParallelReductionFactorOutOfPlane": 1,
 	"EffectiveEchoSpacing": 0.000399995,
 	"DerivedVendorReportedEchoSpacing": 0.000399995,
 	"TotalReadoutTime": 0.0251997,
@@ -101,5 +106,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["derived","_acq-epfid2_run-27_asl"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20261011"
 }
